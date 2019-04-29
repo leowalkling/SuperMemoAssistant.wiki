@@ -1,0 +1,1 @@
+More detailed description of how to use the PDF plugin
