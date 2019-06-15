@@ -8,3 +8,4 @@ TODO
 
 # Using SuperMemoAssistant
 
+![Initial state of SMA](resources/screenshots/0_No_Collection.png)
